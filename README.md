@@ -8,13 +8,13 @@ This is a test version. Thanks for trying it!
 
 ## Download
 
-Go to **[Releases](../../releases/latest)** and pick your file.
+Go to the **[latest release](https://github.com/malachinelsonphotos3-dotcom/muri/releases/latest)** and pick your file under **Assets**.
 
 ### Windows
 
-- **Muri-Setup-Windows.exe** is the one for almost everyone.
-- **Muri-Setup-Windows-ARM.exe** is for laptops with a Snapdragon chip.
-- **Muri-Setup-Windows-32-bit.exe** is only for very old 32-bit PCs.
+- **Muri Setup for Windows** is the one for almost everyone.
+- **Muri Setup for Windows - ARM** is for laptops with a Snapdragon chip.
+- **Muri Setup for Windows - 32-bit** is only for very old 32-bit PCs.
 
 Not sure? Open **Settings → System → About** and look at **System type**.
 
@@ -22,8 +22,8 @@ Double-click the file. Windows will show a blue box that says "Windows protected
 
 ### Mac
 
-- **Muri-Mac-Apple-chip.zip** is for Macs from late 2020 on (M1, M2, M3, M4).
-- **Muri-Mac-Intel.zip** is for older Macs.
+- **Muri for Mac - Apple chip** is for Macs from late 2020 on (M1, M2, M3, M4).
+- **Muri for Mac - Intel** is for older Macs.
 
 Unzip it, drag **Muri** into **Applications**, then open **Terminal** and paste this line once:
 
